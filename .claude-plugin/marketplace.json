@@ -1,0 +1,14 @@
+{
+  "name": "session-share",
+  "owner": {
+    "name": "Ashkan Tofangdar",
+    "url": "https://github.com/Ashkan4472"
+  },
+  "plugins": [
+    {
+      "name": "session-share",
+      "source": "./",
+      "description": "Share one Claude Code session with your team over a private git repo."
+    }
+  ]
+}

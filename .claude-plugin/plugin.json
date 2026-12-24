@@ -1,0 +1,12 @@
+{
+  "name": "session-share",
+  "version": "0.1.0",
+  "description": "Share one Claude Code session with your team over a private git repo: shared turns, shared memory, everyone on their own Claude account.",
+  "author": {
+    "name": "Ashkan Tofangdar",
+    "url": "https://github.com/Ashkan4472"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Ashkan4472/claude-session-share",
+  "homepage": "https://github.com/Ashkan4472/claude-session-share#readme"
+}
